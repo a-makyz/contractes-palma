@@ -3,7 +3,8 @@
 
 Eina de transparència i codi obert per unificar, netejar i fer consultables els contractes menors adjudicats per l'Ajuntament de Palma.
 
-Inspirat en la filosofia de projectes de tecnologia cívica com `contratosdecantabria.es`: **«Publicat no és el mateix que públic»**.
+Inspirat en la filosofia del lluitador Jaime Obregón, de projectes de tecnologia cívica com `contratosdecantabria.es`: **«Publicat no és el mateix que públic»**.
+https://github.com/JaimeObregon
 
 ## El problema
 L'Ajuntament de Palma publica els contractes menors en fitxers trimestrals separats (Excel i PDF). Això impedeix respondre preguntes bàsiques sense fer feina manual repetitiva:
