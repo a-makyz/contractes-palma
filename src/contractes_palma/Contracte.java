@@ -18,3 +18,5 @@ public class Contracte {
         System.out.println("---------------------------------------------------");               
     }   
 }
+
+    
