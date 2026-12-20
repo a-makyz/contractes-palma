@@ -48,3 +48,5 @@ L'Ajuntament de Palma publica els contractes menors en fitxers trimestrals separ
 - [ ] Com exportar o llegir un fitxer Excel/CSV des de Java.
 - [ ] Com dissenyar el model relacional per a contractes i adjudicataris.
 - [ ] Com connectar Java amb MySQL (o importar CSV directament a MySQL).
+- [ ] Aprendre a fer POO.
+
