@@ -9,7 +9,7 @@ public class LectorCsv {
     
     public ArrayList<Contracte> llegirContractes (String rutaFitxer, String trimestre){
     ArrayList<Contracte> contractes = new ArrayList<>();
-        File fitxer = new File(rutaFitxer);
+    File fitxer = new File(rutaFitxer);
 
         
         try (Scanner lector = new Scanner(fitxer, "UTF-8")) {

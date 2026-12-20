@@ -9,7 +9,7 @@ public class Main {
         ArrayList<Contracte> contractes = lector.llegirContractes("data/raw/2026_T3.csv", "2026_T3");
         
         long inici = System.currentTimeMillis();
-        for (int i = 0; i < 5 && i < contractes.size(); i++) {
+        for (int i = 0; i < contractes.size(); i++) {
             contractes.get(i).mostraContracte();
         }
         long fi = System.currentTimeMillis();
